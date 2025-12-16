@@ -1,0 +1,18 @@
+# Utilise une image Docker avec Maven et Java
+image: maven:3.9.6-eclipse-temurin-17
+
+stages:
+  - build
+  - test
+
+# Étape build
+build:
+  stage: build
+  script:
+    - mvn compile
+
+# Étape test
+test:
+  stage: test
+  script:
+    - mvn test
